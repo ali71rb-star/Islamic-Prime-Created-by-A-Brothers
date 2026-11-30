@@ -1,6 +1,0 @@
-*.p12
-*.jks
-*.keystore
-*password*.txt
-*sign-pass*
-build/
