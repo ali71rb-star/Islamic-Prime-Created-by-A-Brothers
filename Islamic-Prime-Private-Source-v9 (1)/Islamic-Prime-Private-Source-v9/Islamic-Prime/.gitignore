@@ -1,0 +1,11 @@
+*.p12
+*.jks
+*.keystore
+*password*.txt
+*sign-pass*
+build/
+.gradle/
+*.iml
+.idea/
+local.properties
+.DS_Store
