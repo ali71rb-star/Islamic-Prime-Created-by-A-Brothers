@@ -1,0 +1,19 @@
+-keep public class com.abrothers.islamicprime.QuranActivity { public <init>(); }
+-keep public class com.abrothers.islamicprime.DuasActivity { public <init>(); }
+-keep public class com.abrothers.islamicprime.KalmaActivity { public <init>(); }
+-keep public class com.abrothers.islamicprime.NamazActivity { public <init>(); }
+-keep public class com.abrothers.islamicprime.ClockActivity { public <init>(); }
+-keep public class com.abrothers.islamicprime.AzkarActivity { public <init>(); }
+-keep public class com.abrothers.islamicprime.QiblaActivity { public <init>(); }
+-keep public class com.abrothers.islamicprime.MainActivity { public <init>(); }
+-keep public class com.abrothers.islamicprime.PrayerActivity { public <init>(); }
+-keep public class com.abrothers.islamicprime.PrayerReceiver { public <init>(); }
+-keep public class com.abrothers.islamicprime.ClockApp { public <init>(); }
+-keep public class com.abrothers.islamicprime.AzanService { public <init>(); }
+-keep public class com.abrothers.islamicprime.RecoveryJob { public <init>(); }
+-keep public class com.abrothers.islamicprime.AnnouncementReceiver { public <init>(); }
+-keep public class com.abrothers.islamicprime.MaintenanceReceiver { public <init>(); }
+# Keep dead-code shrinking, but do not rewrite app control flow or rename symbols.
+-dontoptimize
+-keepattributes SourceFile,LineNumberTable,InnerClasses,EnclosingMethod,Signature
+-dontwarn org.jetbrains.annotations.**
